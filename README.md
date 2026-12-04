@@ -1,4 +1,4 @@
-# Cry Detection 👶
+# Cry Detection
 
 Sistema embarcado de monitoramento inteligente capaz de identificar o choro de bebês por meio de classificação de áudio utilizando Machine Learning.
 
